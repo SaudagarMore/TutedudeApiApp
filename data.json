@@ -9,15 +9,15 @@
     },
     {
       "id": 2,
-      "name": "Sneha Patel",
+      "name": "Faf Amardip",
       "age": 21,
       "grade": "B+",
       "email": "sneha.patel@example.com"
     },
     {
       "id": 3,
-      "name": "Rohan Verma",
-      "age": 22,
+      "name": "Harshad Bhosale",
+      "age": 25,
       "grade": "A-",
       "email": "rohan.verma@example.com"
     }
