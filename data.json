@@ -1,0 +1,25 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Aarav Sharma",
+      "age": 20,
+      "grade": "A",
+      "email": "aarav.sharma@example.com"
+    },
+    {
+      "id": 2,
+      "name": "Sneha Patel",
+      "age": 21,
+      "grade": "B+",
+      "email": "sneha.patel@example.com"
+    },
+    {
+      "id": 3,
+      "name": "Rohan Verma",
+      "age": 22,
+      "grade": "A-",
+      "email": "rohan.verma@example.com"
+    }
+  ]
+}
