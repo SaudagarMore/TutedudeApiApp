@@ -20,6 +20,13 @@
       "age": 25,
       "grade": "A- ",
       "email": "rohan.verma@example.com"
+    },
+    {
+      "id": 4,
+      "name": "pranav ",
+      "age": 28,
+      "grade": "B- ",
+      "email": "pranav.verma@example.com"
     }
   ]
 }
